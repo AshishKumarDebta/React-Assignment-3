@@ -1,0 +1,23 @@
+.btn {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+
+:root {
+  --primary-color: #6200ee;
+}
+
+.header {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px;
+}
+
+.footer {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px;
+}
